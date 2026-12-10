@@ -1,0 +1,1359 @@
+{
+    "equipped_items": [
+        {
+            "item_map": 3,
+            "slot": 0,
+            "team": 3
+        },
+        {
+            "item_map": 43,
+            "slot": 41,
+            "team": 3
+        },
+        {
+            "item_map": 45,
+            "slot": 41,
+            "team": 2
+        },
+        {
+            "item_map": 46,
+            "slot": 0,
+            "team": 2
+        },
+        {
+            "item_map": 52,
+            "slot": 4,
+            "team": 2
+        },
+        {
+            "item_map": 52,
+            "slot": 4,
+            "team": 3
+        },
+        {
+            "item_map": 53,
+            "slot": 3,
+            "team": 2
+        },
+        {
+            "item_map": 53,
+            "slot": 3,
+            "team": 3
+        },
+        {
+            "item_map": 57,
+            "slot": 5,
+            "team": 2
+        },
+        {
+            "item_map": 56,
+            "slot": 15,
+            "team": 2
+        },
+        {
+            "item_map": 22,
+            "slot": 18,
+            "team": 2
+        },
+        {
+            "item_map": 22,
+            "slot": 18,
+            "team": 3
+        },
+        {
+            "item_map": 33,
+            "slot": 2,
+            "team": 2
+        },
+        {
+            "item_map": 50,
+            "slot": 6,
+            "team": 2
+        },
+        {
+            "item_map": 50,
+            "slot": 6,
+            "team": 3
+        },
+        {
+            "item_map": 29,
+            "slot": 14,
+            "team": 2
+        },
+        {
+            "item_map": 41,
+            "slot": 14,
+            "team": 3
+        },
+        {
+            "item_map": 90,
+            "slot": 15,
+            "team": 3
+        },
+        {
+            "item_map": 101,
+            "slot": 2,
+            "team": 3
+        }
+    ],
+    "inventory_system": [
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 507,
+            "item_map": 3,
+            "item_type": 2,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 415,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 9,
+            "item_map": 22,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 344,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": -0.16842103004455566,
+                    "offset_y": 0.0011333322618156672,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 37,
+                    "offset_x": -0.12631578743457794,
+                    "offset_y": -0.06459999829530716,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 13,
+            "item_map": 29,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 428,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 1750,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 1750,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 1750,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 1750,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 1750,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 4,
+            "item_map": 33,
+            "item_type": 0,
+            "keychain": {
+                "id": 37,
+                "seed": 37,
+                "x": -1.414330244064331,
+                "y": 0.04181910678744316,
+                "z": 2.4749972820281982
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 38,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 37,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 37,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 37,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 37,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 37,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 16,
+            "item_map": 41,
+            "item_type": 0,
+            "keychain": {
+                "id": 7,
+                "seed": 0,
+                "x": 15.815437316894531,
+                "y": 0.41678091883659363,
+                "z": 14.812614440917969
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 309,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 2736,
+                    "offset_x": 0.08000002056360245,
+                    "offset_y": 0.005666671320796013,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 5030,
+            "item_map": 43,
+            "item_type": 3,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 10048,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 5030,
+            "item_map": 44,
+            "item_type": 3,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 10045,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 5030,
+            "item_map": 45,
+            "item_type": 3,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 10038,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 515,
+            "item_map": 46,
+            "item_type": 2,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 568,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 1,
+            "item_map": 50,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 757,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 5169,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5031,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5031,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5031,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5031,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 36,
+            "item_map": 52,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 125,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 2,
+            "item_map": 53,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": 1,
+            "m_custom_name": "",
+            "m_paint_kit": 491,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 5907,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 3051,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5741,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5737,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5340,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 7,
+            "item_map": 56,
+            "item_type": 0,
+            "keychain": {
+                "id": 29,
+                "seed": 0,
+                "x": 6.732266426086426,
+                "y": 0.7537932991981506,
+                "z": 2.3513646125793457
+            },
+            "m_StatTrak": 67,
+            "m_custom_name": "",
+            "m_paint_kit": 724,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 73,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 73,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 73,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 73,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 73,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 30,
+            "item_map": 57,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 459,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 2356,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 2350,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 2347,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 2344,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 60,
+            "item_map": 90,
+            "item_type": 0,
+            "keychain": {
+                "id": 18,
+                "seed": 0,
+                "x": 33.446502685546875,
+                "y": 1.0852469205856323,
+                "z": 4.564361095428467
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 445,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 3201,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 4989,
+                    "offset_x": 0.19789476692676544,
+                    "offset_y": 0.012466665357351303,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 5342,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        },
+        {
+            "colors": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "item_index": 61,
+            "item_map": 101,
+            "item_type": 1,
+            "keychain": {
+                "id": 0,
+                "seed": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "m_StatTrak": -1,
+            "m_custom_name": "",
+            "m_paint_kit": 277,
+            "m_seed": 1,
+            "m_wear": 9.999999747378752e-05,
+            "pet": {
+                "food_expiration_date": 0,
+                "level": 1,
+                "next_upgrade_date": 0
+            },
+            "stickers": [
+                {
+                    "id": 0,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 52,
+                    "offset_x": 0.004210567567497492,
+                    "offset_y": 0.0033999967854470015,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 61,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 96,
+                    "offset_x": 0.0,
+                    "offset_y": 0.0,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                },
+                {
+                    "id": 63,
+                    "offset_x": 0.004210567567497492,
+                    "offset_y": 0.08500000089406967,
+                    "rotation": 0.0,
+                    "scale": 1.0,
+                    "schema_slot": -1,
+                    "wear": 0.0
+                }
+            ]
+        }
+    ],
+    "visuals": {
+        "aspect_ratio": 1.399999976158142,
+        "aspect_ratio_enabled": false,
+        "override_viewmodel_fov": false,
+        "override_viewmodel_value": 68,
+        "override_viewmodel_value_fov_x": 0,
+        "override_viewmodel_value_fov_y": 0,
+        "override_viewmodel_value_fov_z": 0,
+        "override_world_fov": false,
+        "override_world_fov_value": 90,
+        "override_world_fov_value_scoped": 90,
+        "third_person_distance": 100,
+        "third_person_enabled": false,
+        "third_person_key": 0,
+        "third_person_mode": 0
+    },
+    "world": {
+        "clouds_color_a": 1.0,
+        "clouds_color_b": 0.9411765336990356,
+        "clouds_color_g": 0.9411765336990356,
+        "clouds_color_r": 0.9411765336990356,
+        "dry_intensity": 0.0,
+        "enable_lambency": false,
+        "enable_lightnings_mod": false,
+        "enable_sky_modulation": false,
+        "enable_world_exposure": false,
+        "enable_world_modulation": false,
+        "enable_world_weather": false,
+        "hash_input_buffer": "",
+        "lambency_value": 1.0,
+        "leaf_sway_intensity": 10.0,
+        "lightings_color_a": 1.0,
+        "lightings_color_b": 0.9411765336990356,
+        "lightings_color_g": 0.9411765336990356,
+        "lightings_color_r": 0.9411765336990356,
+        "manual_test_enabled": false,
+        "rain_intensity": 1.25,
+        "sky_color_a": 1.0,
+        "sky_color_b": 0.9411765336990356,
+        "sky_color_g": 0.9411765336990356,
+        "sky_color_r": 0.9411765336990356,
+        "sun_color_a": 1.0,
+        "sun_color_b": 0.9411765336990356,
+        "sun_color_g": 0.9411765336990356,
+        "sun_color_r": 0.9411765336990356,
+        "test_hash": 0,
+        "test_value": 0.0,
+        "weather_index": 0,
+        "weather_multiplier": 1,
+        "wet_coverage": 1.0,
+        "wet_enabled": false,
+        "wet_speed": 1.25,
+        "world_color_a": 1.0,
+        "world_color_b": 0.9411765336990356,
+        "world_color_g": 0.9411765336990356,
+        "world_color_r": 0.9411765336990356,
+        "world_exposure": 0
+    }
+}
